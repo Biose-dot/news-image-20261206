@@ -104,9 +104,8 @@ for line in wrap("F-16 CRASHES NEAR THE STRAIT OF HORMUZ",
     y += 54
 
 y = 250
-for line in wrap("Pilot rescued by an uncrewed drone boat - as five oil "
-                 "tankers catch fire in the strait, Iran says.",
-                 sans(21), W - 2 * MARGIN):
+for line in ("Pilot rescued by an uncrewed drone boat - as five oil",
+             "tankers catch fire in the strait, Iran says."):
     centered(y, line, sans(21))
     y += 27
 
@@ -128,7 +127,11 @@ d.polygon([(110, 376), (215, 360), (255, 370), (215, 382), (110, 386)],
           fill=JET)
 d.polygon([(120, 376), (140, 352), (155, 374)], fill=JET)
 d.polygon([(165, 380), (140, 404), (185, 382)], fill=JET)
+d.polygon([(108, 374), (122, 358), (130, 374)], fill=JET)
 d.ellipse([222, 364, 240, 374], fill=(180, 210, 225))
+# thin contrail trailing the jet
+d.line([(96, 372), (110, 376)], fill=(235, 245, 250), width=2)
+d.line([(96, 384), (110, 384)], fill=(235, 245, 250), width=2)
 
 # tanker 1 (left), smoking
 d.rectangle([90, 448, 360, 478], fill=HULL)
